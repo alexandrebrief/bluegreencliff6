@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bluegreencliff | Artiste Musical</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Operator+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <!-- Bannière Cookies -->
+    <div id="cookieConsent" class="cookie-banner">
+        <div class="cookie-content">
+            <p>Ce site utilise des cookies pour améliorer votre expérience.</p>
+            <div class="cookie-buttons">
+                <button id="acceptCookies" class="btn cookie-accept">Accepter</button>
+                <button id="rejectCookies" class="btn cookie-reject">Refuser</button>
+                <a href="politique.html" class="cookie-link">Politique</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="nav-content">
+            <a href="/" class="nav-logo">
+                <span class="logo-gradient">bluegreencliff</span>
+            </a>
+            <div class="nav-links">
+                <a href="#musique" class="nav-link" data-text="Musique">Musique</a>
+                <a href="billeterie.html" class="nav-link" data-text="Billeterie">Billeterie</a>
+                <a href="#contact" class="nav-link" data-text="Contact">Contact</a>
+                <a href="https://www.youtube.com/@bluegreencliff" target="_blank" class="nav-icon">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+            <button class="menu-toggle">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Section Hero -->
+    <section class="hero-section">
+        <div class="hero-container">
+            <!-- Nom principal avec effet -->
+            <div class="artist-name-container">
+                <h1 class="artist-name">
+                    <span class="name-part name-blue">blue</span>
+                    <span class="name-part name-green">green</span>
+                    <span class="name-part name-cliff">cliff</span>
+                </h1>
+                <div class="name-underline">
+                    <div class="underline-wave"></div>
+                </div>
+            </div>
+            
+            <!-- Sous-titre avec effet de glitch -->
+            <div class="artist-subtitle">
+                <p class="subtitle-text glitch" data-text="artiste musical expérimental">
+                    artiste musical expérimental
+                </p>
+            </div>
+            
+            <!-- Éléments visuels flottants -->
+            <div class="floating-elements">
+                <div class="floating-circle circle-1"></div>
+                <div class="floating-circle circle-2"></div>
+                <div class="floating-circle circle-3"></div>
+                <div class="floating-note note-1">
+                    <i class="fas fa-music"></i>
+                </div>
+                <div class="floating-note note-2">
+                    <i class="fas fa-headphones"></i>
+                </div>
+                <div class="floating-note note-3">
+                    <i class="fas fa-wave-square"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Musique -->
+    <section id="musique" class="musique-section">
+        <div class="musique-container">
+            <h2 class="section-title">Musique</h2>
+            
+            <div class="musique-content">
+                <!-- Vidéo YouTube intégrée -->
+                <div class="video-section">
+                    <h3 class="video-title">Dernière création</h3>
+                    <div class="video-wrapper">
+                        <div class="video-container">
+                            <iframe 
+                                src="https://www.youtube.com/embed/uQ1ssLKY8VQ" 
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <p class="video-description">Une exploration sonore unique de bluegreencliff</p>
+                            <a href="https://www.youtube.com/@bluegreencliff" target="_blank" class="video-channel-link">
+                                <i class="fab fa-youtube"></i> Voir la chaîne complète
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Biographie -->
+                <div class="biographie-section">
+                    <h3 class="biographie-title">À propos</h3>
+                    <div class="biographie-content">
+                        <p class="biographie-text">
+                            bluegreencliff est un artiste indépendant qui apporte son esthétique, 
+                            sa vision de la musique avec un style personnel qui laisse place à la 
+                            créativité et à l'expérimentation. Il a notamment travaillé avec 
+                            plusieurs grands noms de la musique.
+                        </p>
+                        <div class="biographie-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">50+</div>
+                                <div class="stat-label">créations</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">100%</div>
+                                <div class="stat-label">expérimental</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">∞</div>
+                                <div class="stat-label">innovant</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <h2 class="section-title">Contact</h2>
+            <p class="contact-subtitle">Pour toute collaboration ou projet musical</p>
+            
+            <!-- Formulaire uniquement -->
+            <div class="form-section">
+                <form class="contact-form" action="https://formspree.io/f/xbdajbzz" method="POST" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Votre email" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="text" name="subject" placeholder="Sujet" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Votre message" rows="6" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        <span>Envoyer le message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                    
+                    <p class="form-status" id="formStatus"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="artistic-footer">
+        <div class="footer-container">
+            <div class="footer-wave">
+                <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                    <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+                </svg>
+            </div>
+            
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-logo">bluegreencliff</span>
+                    <p class="footer-tagline">art · musique · innovation</p>
+                </div>
+                
+                <div class="footer-social">
+                    <a href="https://www.youtube.com/@bluegreencliff" target="_blank" class="social-link" title="YouTube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                    <a href="#" class="social-link" title="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-link" title="SoundCloud">
+                        <i class="fab fa-soundcloud"></i>
+                    </a>
+                </div>
+                
+                <div class="footer-legal">
+                    <p>© 2024 bluegreencliff — création sonore</p>
+                    <div class="legal-links">
+                        <a href="mentions.html" class="legal-link">mentions</a>
+                        <span class="separator">•</span>
+                        <a href="politique.html" class="legal-link">confidentialité</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
